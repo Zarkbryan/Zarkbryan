@@ -17,7 +17,7 @@ You can click the Preview link to take a look at your changes.
 zarkbryan@github
 -----------------
 OS: .......................... Windows, Android, Linux, Ubuntu
-Uptime: ...................... CS Student, Gulu University
+Uptime: ...................... 3rd year
 Host: ........................ 127.0.0.1
 Kernel: ...................... Independent Developer
 IDE: ......................... VS Code, Android Studio, Terminal, Visual Studio, Notepad ++
