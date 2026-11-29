@@ -7,7 +7,7 @@ You can click the Preview link to take a look at your changes.
 <div align="center">
 
 # Hi 👋, I'm Aloro Isaac Brian
-### Building trading bots, Whatsapp bots, Telegram bots, mobile apps, and whatever else breaks in interesting ways.
+### Building Web Systems, Desktop Apps, trading bots, Whatsapp bots, Telegram bots, mobile apps, and whatever else breaks in interesting ways.
 
 </div>
 
@@ -18,15 +18,15 @@ zarkbryan@github
 -----------------
 OS: .......................... Windows, Android, Linux, Ubuntu
 Uptime: ...................... CS Student, Gulu University
-Host: ........................ blackhat
+Host: ........................ 127.0.0.1
 Kernel: ...................... Independent Developer
 IDE: ......................... VS Code, Android Studio, Terminal, Visual Studio, Notepad ++
 
-Languages.Programming: ....... Python, Dart, JavaScript, C
+Languages.Programming: ....... Python, Dart, JavaScript, C, Java
 Focus: ....................... Algo Trading Bots, Mobile & Web Apps
-Currently Building: .......... AgriConnect (Flutter + Supabase)
+Currently Building: .......... AgriConnect
                                Zark_pay
-                               Zarkbots
+                               Zark-bots
 
 — Contact
 WhatsApp: .................... wa.me/256762086532
