@@ -22,8 +22,9 @@ Host: ........................ 127.0.0.1
 Kernel: ...................... Independent Developer
 IDE: ......................... VS Code, Android Studio, Terminal, Visual Studio, Notepad ++
 
-Languages.Programming: ....... Python, Dart, JavaScript, C, Java
+Languages.Programming: ....... Python, Dart, JavaScript, C, Java, PHP
 Focus: ....................... Algo Trading Bots, Mobile & Web Apps
+Frameworks: .................. React,Django, FastAPI, Express, Next.js
 Currently Building: .......... AgriConnect
                                Zark_pay
                                Zark-bots
